@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="YUVA SOFTWARE - Custom software development, mobile apps, websites and business automation solutions. Your Vision, Our Technology." />
+  <title>YUVA SOFTWARE | Custom Software, Mobile Apps & Websites</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&family=Montserrat:wght@600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Tailwind CDN (available for future utility edits) -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <script>
+    try {
+      if (localStorage.getItem('yuva-theme') === 'dark') {
+        document.documentElement.classList.add('dark-mode');
+      }
+    } catch (e) {}
+  </script>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css?v=2" />
+</head>
+<body>
+
+  <!-- ============ HEADER / NAVBAR ============ -->
+  <header id="navbar" class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">
+        <span class="logo-mark"><i class="fa-solid fa-code"></i></span>
+        <span class="logo-text">
+          <strong>YUVA</strong> SOFTWARE
+          <small>Your Vision, Our Technology</small>
+        </span>
+      </a>
+
+      <nav id="navMenu" class="nav-menu" aria-label="Main navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#solutions" class="nav-link">Solutions</a>
+        <a href="#process" class="nav-link">Process</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="#contact" class="btn btn-primary nav-cta">Get Quote</a>
+      </nav>
+
+      <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+
+      <button id="hamburger" class="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section id="home" class="hero">
+    <div class="hero-bg"></div>
+    <div class="container hero-grid">
+      <div class="hero-content reveal">
+        <span class="badge">
+          <i class="fa-solid fa-bolt"></i>
+          Custom Software • Mobile Apps • Websites • Support
+        </span>
+        <h1>Smart Software Solutions for <span class="text-orange">Every Business</span></h1>
+        <p class="hero-sub">
+          We build custom software, websites, and mobile applications for medical shops,
+          grocery stores, electrical stores, restaurants, small businesses, startups, and student projects.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">
+            <i class="fa-regular fa-comment-dots"></i> Get Free Consultation
+          </a>
+          <a href="#services" class="btn btn-ghost">
+            <i class="fa-solid fa-list-check"></i> View Services
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Dashboard-style visual card -->
+      <div class="hero-visual reveal">
+        <div class="dash-card">
+          <div class="dash-top">
+            <span class="dots"><i></i><i></i><i></i></span>
+            <span class="dash-title"><i class="fa-solid fa-gauge-high"></i> Project Dashboard</span>
+          </div>
+          <div class="dash-brand">We Code. <span class="text-orange">You Grow.</span></div>
+          <ul class="dash-list">
+            <li><i class="fa-solid fa-code"></i> Custom Software Development</li>
+            <li><i class="fa-solid fa-mobile-screen-button"></i> Mobile App Development</li>
+            <li><i class="fa-solid fa-globe"></i> Website Development</li>
+            <li><i class="fa-solid fa-chart-line"></i> Business Management Solutions</li>
+            <li><i class="fa-solid fa-graduation-cap"></i> Final Year Projects</li>
+            <li><i class="fa-solid fa-cloud-arrow-up"></i> Deployment &amp; Maintenance</li>
+          </ul>
+          <div class="dash-footer">
+            <div><i class="fa-solid fa-shield-halved"></i> Secure</div>
+            <div><i class="fa-solid fa-rocket"></i> Scalable</div>
+            <div><i class="fa-solid fa-handshake"></i> Trusted</div>
+          </div>
+        </div>
+        <div class="float-badge f1"><i class="fa-solid fa-screwdriver-wrench"></i> 24/7 Support</div>
+        <div class="float-badge f2"><i class="fa-solid fa-cloud"></i> Cloud Deploy</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CORE SERVICES ============ -->
+  <section id="services" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">What We Do</span>
+        <h2>Our Core Services</h2>
+        <p>We build reliable and scalable digital solutions for businesses, startups, and students.</p>
+      </div>
+
+      <div class="grid grid-4">
+        <article class="card service-card reveal">
+          <div class="card-icon"><i class="fa-solid fa-code"></i></div>
+          <h3>Custom Software</h3>
+          <p>Business software, billing systems, inventory solutions, dashboards, and automation tools.</p>
+          <a href="#contact" class="card-link" data-service="Custom Software">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <article class="card service-card reveal">
+          <div class="card-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+          <h3>Mobile Apps</h3>
+          <p>Android applications for stores, inventory, booking, delivery, and custom business workflows.</p>
+          <a href="#contact" class="card-link" data-service="Mobile App Development">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <article class="card service-card reveal">
+          <div class="card-icon"><i class="fa-solid fa-globe"></i></div>
+          <h3>Websites</h3>
+          <p>Business websites, startup landing pages, admin dashboards, and web applications.</p>
+          <a href="#contact" class="card-link" data-service="Website Development">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <article class="card service-card reveal">
+          <div class="card-icon"><i class="fa-solid fa-headset"></i></div>
+          <h3>Support &amp; Maintenance</h3>
+          <p>Deployment, updates, bug fixing, hosting, feature enhancements, and technical support.</p>
+          <a href="#contact" class="card-link" data-service="Other">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BUSINESS SOLUTIONS ============ -->
+  <section id="solutions" class="section section-alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Industry Solutions</span>
+        <h2>Software Solutions for Every Business</h2>
+        <p>We design practical, user-friendly software for local businesses and growing startups.</p>
+      </div>
+
+      <div class="grid grid-3">
+        <!-- Medical (Green) -->
+        <article class="card solution-card accent-green reveal">
+          <div class="sol-head">
+            <div class="sol-icon"><i class="fa-solid fa-prescription-bottle-medical"></i></div>
+            <h3>Medical Shop Software</h3>
+          </div>
+          <ul class="feat-list">
+            <li><i class="fa-solid fa-check"></i> Inventory &amp; Stock Management</li>
+            <li><i class="fa-solid fa-check"></i> Medicine Expiry Alerts</li>
+            <li><i class="fa-solid fa-check"></i> Billing &amp; GST Invoices</li>
+            <li><i class="fa-solid fa-check"></i> Prescription Management</li>
+            <li><i class="fa-solid fa-check"></i> Customer Purchase History</li>
+            <li><i class="fa-solid fa-check"></i> WhatsApp Refill Reminders</li>
+          </ul>
+          <a href="#contact" class="btn btn-soft btn-green">Request Demo <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <!-- Grocery (Orange) -->
+        <article class="card solution-card accent-orange reveal">
+          <div class="sol-head">
+            <div class="sol-icon"><i class="fa-solid fa-basket-shopping"></i></div>
+            <h3>Grocery Store Software</h3>
+          </div>
+          <ul class="feat-list">
+            <li><i class="fa-solid fa-check"></i> POS Billing System</li>
+            <li><i class="fa-solid fa-check"></i> Barcode Scanning</li>
+            <li><i class="fa-solid fa-check"></i> Inventory Tracking</li>
+            <li><i class="fa-solid fa-check"></i> Supplier Management</li>
+            <li><i class="fa-solid fa-check"></i> Daily Sales Reports</li>
+            <li><i class="fa-solid fa-check"></i> Loyalty Points &amp; Discounts</li>
+          </ul>
+          <a href="#contact" class="btn btn-soft btn-orange">Request Demo <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <!-- Electrical (Blue) -->
+        <article class="card solution-card accent-blue reveal">
+          <div class="sol-head">
+            <div class="sol-icon"><i class="fa-solid fa-bolt"></i></div>
+            <h3>Electrical Store Software</h3>
+          </div>
+          <ul class="feat-list">
+            <li><i class="fa-solid fa-check"></i> Product Inventory Management</li>
+            <li><i class="fa-solid fa-check"></i> Warranty Tracking</li>
+            <li><i class="fa-solid fa-check"></i> Service Request Management</li>
+            <li><i class="fa-solid fa-check"></i> Purchase &amp; Sales Reports</li>
+            <li><i class="fa-solid fa-check"></i> Customer Database</li>
+            <li><i class="fa-solid fa-check"></i> Invoice Generation</li>
+          </ul>
+          <a href="#contact" class="btn btn-soft btn-blue">Request Demo <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ INDUSTRIES WE SERVE ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Built For Your Market</span>
+        <h2>Industries We Serve</h2>
+        <p>YUVA SOFTWARE creates practical digital systems for shop owners, local businesses, startups, and students.</p>
+      </div>
+
+      <div class="industry-grid">
+        <article class="card industry-card reveal">
+          <div class="industry-icon green"><i class="fa-solid fa-prescription-bottle-medical"></i></div>
+          <h3>Medical Shops</h3>
+          <p>Expiry alerts, billing, stock control, customer history, and medicine inventory.</p>
+        </article>
+
+        <article class="card industry-card reveal">
+          <div class="industry-icon orange"><i class="fa-solid fa-basket-shopping"></i></div>
+          <h3>Grocery Stores</h3>
+          <p>POS billing, barcode support, sales reports, supplier records, and discounts.</p>
+        </article>
+
+        <article class="card industry-card reveal">
+          <div class="industry-icon blue"><i class="fa-solid fa-bolt"></i></div>
+          <h3>Electrical Stores</h3>
+          <p>Product inventory, warranty tracking, service requests, and invoice generation.</p>
+        </article>
+
+        <article class="card industry-card reveal">
+          <div class="industry-icon orange"><i class="fa-solid fa-utensils"></i></div>
+          <h3>Restaurants</h3>
+          <p>QR menus, table booking, order management, kitchen dashboard, and payments.</p>
+        </article>
+
+        <article class="card industry-card reveal">
+          <div class="industry-icon blue"><i class="fa-solid fa-store"></i></div>
+          <h3>Small Businesses</h3>
+          <p>Attendance, payroll, CRM, invoice systems, dashboards, and automation tools.</p>
+        </article>
+
+        <article class="card industry-card reveal">
+          <div class="industry-icon green"><i class="fa-solid fa-graduation-cap"></i></div>
+          <h3>Students / Final Year Projects</h3>
+          <p>Guided project development for Python, Django, Android, AI/ML, and web systems.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECT CATEGORIES ============ -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Project Types</span>
+        <h2>Project Categories</h2>
+        <p>Choose the right development track for your business software or academic project.</p>
+      </div>
+
+      <div class="category-grid">
+        <article class="card category-card reveal">
+          <div class="category-top">
+            <div class="category-icon"><i class="fa-solid fa-briefcase"></i></div>
+            <div>
+              <span>For Shops &amp; Businesses</span>
+              <h3>Business Software</h3>
+            </div>
+          </div>
+          <ul class="category-list">
+            <li><i class="fa-solid fa-receipt"></i> Billing systems</li>
+            <li><i class="fa-solid fa-boxes-stacked"></i> Inventory systems</li>
+            <li><i class="fa-solid fa-cash-register"></i> POS software</li>
+            <li><i class="fa-solid fa-users-gear"></i> CRM software</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary category-btn">Discuss Business Software</a>
+        </article>
+
+        <article class="card category-card reveal">
+          <div class="category-top">
+            <div class="category-icon"><i class="fa-solid fa-user-graduate"></i></div>
+            <div>
+              <span>For Students</span>
+              <h3>Student Projects</h3>
+            </div>
+          </div>
+          <ul class="category-list">
+            <li><i class="fa-brands fa-python"></i> Python projects</li>
+            <li><i class="fa-solid fa-server"></i> Django projects</li>
+            <li><i class="fa-solid fa-brain"></i> AI/ML projects</li>
+            <li><i class="fa-brands fa-android"></i> Android projects</li>
+          </ul>
+          <a href="#contact" class="btn btn-ghost-dark category-btn">Start Student Project</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MORE SERVICES ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Beyond Business Software</span>
+        <h2>More Services We Offer</h2>
+        <p>Beyond business software, we also help with student projects, advanced solutions, and digital systems.</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card more-card reveal">
+          <div class="more-icon"><i class="fa-solid fa-utensils"></i></div>
+          <h3>Restaurant Management</h3>
+          <ul class="mini-list">
+            <li>Table Booking</li><li>QR Menu</li><li>Order Management</li>
+            <li>Kitchen Dashboard</li><li>Billing &amp; Payments</li>
+          </ul>
+        </article>
+
+        <article class="card more-card reveal">
+          <div class="more-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+          <h3>Educational Projects</h3>
+          <ul class="mini-list">
+            <li>Student Management</li><li>Attendance System</li><li>Online Examination</li>
+            <li>Library Management</li><li>Final Year Projects</li>
+          </ul>
+        </article>
+
+        <article class="card more-card reveal">
+          <div class="more-icon"><i class="fa-solid fa-briefcase"></i></div>
+          <h3>Small Business Solutions</h3>
+          <ul class="mini-list">
+            <li>Employee Attendance</li><li>Payroll Management</li><li>CRM Systems</li>
+            <li>Invoice &amp; Accounting</li>
+          </ul>
+        </article>
+
+        <article class="card more-card reveal">
+          <div class="more-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+          <h3>Mobile App Development</h3>
+          <ul class="mini-list">
+            <li>Android Apps</li><li>Business Apps</li><li>Inventory Apps</li><li>Booking Apps</li>
+          </ul>
+        </article>
+
+        <article class="card more-card reveal">
+          <div class="more-icon"><i class="fa-solid fa-microchip"></i></div>
+          <h3>AI / Advanced Solutions</h3>
+          <ul class="mini-list">
+            <li>Sales Prediction</li><li>Customer Support Chatbot</li>
+            <li>Face Recognition Attendance</li><li>Inventory Forecasting</li>
+          </ul>
+        </article>
+
+        <article class="card more-card reveal">
+          <div class="more-icon"><i class="fa-solid fa-laptop-code"></i></div>
+          <h3>Web &amp; Software Solutions</h3>
+          <ul class="mini-list">
+            <li>Web Applications</li><li>Desktop Applications</li>
+            <li>Database Solutions</li><li>SaaS Development</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WORK PROCESS ============ -->
+  <section id="process" class="section section-alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">How We Work</span>
+        <h2>Our Work Process</h2>
+        <p>Simple, transparent, and delivery-focused workflow for every project.</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card step-card reveal">
+          <div class="step-num">01</div>
+          <div class="step-icon"><i class="fa-solid fa-comments"></i></div>
+          <h3>Requirement Discussion</h3>
+          <p>We understand your business needs, project goals, and feature requirements.</p>
+        </article>
+
+        <article class="card step-card reveal">
+          <div class="step-num">02</div>
+          <div class="step-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+          <h3>Planning &amp; Analysis</h3>
+          <p>We analyze the project scope, timeline, technology, and delivery plan.</p>
+        </article>
+
+        <article class="card step-card reveal">
+          <div class="step-num">03</div>
+          <div class="step-icon"><i class="fa-solid fa-pen-ruler"></i></div>
+          <h3>Design &amp; Development</h3>
+          <p>We start designing and building your software with regular updates.</p>
+        </article>
+
+        <article class="card step-card reveal">
+          <div class="step-num">04</div>
+          <div class="step-icon"><i class="fa-solid fa-vial-circle-check"></i></div>
+          <h3>Testing &amp; Quality Check</h3>
+          <p>We test the software for performance, usability, and bug fixes.</p>
+        </article>
+
+        <article class="card step-card reveal">
+          <div class="step-num">05</div>
+          <div class="step-icon"><i class="fa-solid fa-cloud-arrow-up"></i></div>
+          <h3>Deployment</h3>
+          <p>We deploy the website, software, or app for actual business use.</p>
+        </article>
+
+        <article class="card step-card reveal">
+          <div class="step-num">06</div>
+          <div class="step-icon"><i class="fa-solid fa-life-ring"></i></div>
+          <h3>Support &amp; Maintenance</h3>
+          <p>We provide ongoing support, updates, and maintenance after delivery.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHY CHOOSE US ============ -->
+  <section class="section why-section">
+    <div class="container">
+      <div class="why-grid">
+        <div class="why-intro reveal">
+          <span class="eyebrow light">Why Trust Us</span>
+          <h2>Why Choose <span class="text-orange">YUVA SOFTWARE?</span></h2>
+          <p>We build smart, reliable, and scalable software solutions that simplify business operations and increase growth.</p>
+          <a href="#contact" class="btn btn-primary">Start Your Project <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="why-list">
+          <div class="why-item reveal"><i class="fa-solid fa-circle-check"></i><div><h4>Custom-built business solutions</h4><p>Tailored software designed around your exact workflow and goals.</p></div></div>
+          <div class="why-item reveal"><i class="fa-solid fa-circle-check"></i><div><h4>Affordable pricing</h4><p>Startup-friendly rates with transparent, no-surprise quotes.</p></div></div>
+          <div class="why-item reveal"><i class="fa-solid fa-circle-check"></i><div><h4>On-time delivery</h4><p>Clear timelines and dependable delivery for every project.</p></div></div>
+          <div class="why-item reveal"><i class="fa-solid fa-circle-check"></i><div><h4>Scalable software architecture</h4><p>Solutions built to grow as your business expands.</p></div></div>
+          <div class="why-item reveal"><i class="fa-solid fa-circle-check"></i><div><h4>Friendly support and maintenance</h4><p>Ongoing help, updates, and quick issue resolution.</p></div></div>
+          <div class="why-item reveal"><i class="fa-solid fa-circle-check"></i><div><h4>For businesses, startups &amp; students</h4><p>Flexible services for every stage and budget.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Get In Touch</span>
+        <h2>Let's Turn Your Idea Into a Powerful Solution</h2>
+        <p>Tell us about your project and we'll get back to you with the right plan.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Contact info -->
+        <div class="contact-info reveal">
+          <a class="info-card" href="tel:+919686806111" aria-label="Call YUVA SOFTWARE">
+            <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <h4>Call Us</h4>
+              <span class="info-link">9686806111</span>
+            </div>
+          </a>
+          <a class="info-card" href="mailto:yuva04461@gmail.com" aria-label="Email YUVA SOFTWARE">
+            <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <h4>Email Us</h4>
+              <span class="info-link">yuva04461@gmail.com</span>
+            </div>
+          </a>
+          <a class="info-card js-whatsapp-link" href="whatsapp://send?phone=919686806111&text=Hi%20YUVA%20SOFTWARE!%20I%20would%20like%20to%20discuss%20a%20project." data-message="Hi YUVA SOFTWARE! I would like to discuss a project." aria-label="Chat with YUVA SOFTWARE on WhatsApp">
+            <div class="info-icon whatsapp"><i class="fa-brands fa-whatsapp"></i></div>
+            <div>
+              <h4>WhatsApp</h4>
+              <span class="info-link">Chat with us</span>
+            </div>
+          </a>
+
+          <div class="info-note">
+            <i class="fa-solid fa-shield-halved"></i>
+            <p>Quick response within 24 hours. Your details stay private and secure.</p>
+          </div>
+        </div>
+
+        <!-- Contact form -->
+        <form id="inquiryForm" class="contact-form reveal" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Your full name" />
+              <small class="error" id="nameErr"></small>
+            </div>
+            <div class="field">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" />
+              <small class="error" id="phoneErr"></small>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" />
+              <small class="error" id="emailErr"></small>
+            </div>
+            <div class="field">
+              <label for="service">Service Needed</label>
+              <select id="service" name="service">
+                <option value="">Select a service</option>
+                <option value="Medical Shop Software">Medical Shop Software</option>
+                <option value="Grocery Store Software">Grocery Store Software</option>
+                <option value="Electrical Store Software">Electrical Store Software</option>
+                <option value="Website Development">Website Development</option>
+                <option value="Mobile App Development">Mobile App Development</option>
+                <option value="Final Year Project">Final Year Project</option>
+                <option value="Custom Software">Custom Software</option>
+                <option value="Other">Other</option>
+              </select>
+              <small class="error" id="serviceErr"></small>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="message">Message / Requirement</label>
+            <textarea id="message" name="message" rows="4" placeholder="Describe your project or requirement..."></textarea>
+            <small class="error" id="messageErr"></small>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Send Inquiry</button>
+            <a href="tel:+919686806111" class="btn btn-ghost-dark"><i class="fa-solid fa-phone"></i> Call Now</a>
+          </div>
+
+          <div id="formSuccess" class="form-success">
+            <i class="fa-solid fa-circle-check"></i> <span>Thank you! Your inquiry has been sent successfully. We'll get back to you shortly.</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <span class="logo-mark"><i class="fa-solid fa-code"></i></span>
+          <span class="logo-text"><strong>YUVA</strong> SOFTWARE</span>
+        </a>
+        <p class="footer-tag">Your Vision, Our Technology</p>
+        <p class="footer-desc">Custom software, mobile apps, websites and business automation built for local businesses, startups, and students.</p>
+        <div class="socials">
+          <a href="whatsapp://send?phone=919686806111&text=Hi%20YUVA%20SOFTWARE!%20I%20would%20like%20to%20discuss%20a%20project." class="js-whatsapp-link" data-message="Hi YUVA SOFTWARE! I would like to discuss a project." aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="mailto:yuva04461@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+          <a href="tel:+919686806111" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#solutions">Solutions</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Custom Software</a></li>
+          <li><a href="#services">Mobile Apps</a></li>
+          <li><a href="#services">Websites</a></li>
+          <li><a href="#services">Support &amp; Maintenance</a></li>
+          <li><a href="#solutions">Business Solutions</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="footer-contact">
+          <li><i class="fa-solid fa-phone"></i> <a href="tel:+919686806111">9686806111</a></li>
+          <li><i class="fa-solid fa-envelope"></i> <a href="mailto:yuva04461@gmail.com">yuva04461@gmail.com</a></li>
+          <li><i class="fa-brands fa-whatsapp"></i> <a href="whatsapp://send?phone=919686806111&text=Hi%20YUVA%20SOFTWARE!%20I%20would%20like%20to%20discuss%20a%20project." class="js-whatsapp-link" data-message="Hi YUVA SOFTWARE! I would like to discuss a project.">WhatsApp Chat</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 YUVA SOFTWARE. All rights reserved.</p>
+        <p>Crafted with <i class="fa-solid fa-heart"></i> for growing businesses.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="toTop" class="to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <script src="script.js?v=16" defer></script>
+</body>
+</html>
